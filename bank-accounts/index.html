@@ -10,29 +10,36 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
-<!-- لوگوی بانک‌ها. برای استفاده محلی: npm install iranianbanklogos و جایگزینی این آدرس با dist/ibl.css -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/iranianbanklogos/dist/ibl.css">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <div class="background"></div>
+<svg class="pcb" viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <g class="pcb-base"><path d="M0 90H60L90 120V260L115 285H170"/><path d="M0 200H30L55 225V420L80 445H140"/><path d="M0 360H20L40 380V560L70 590H120L140 610V700"/><path d="M0 640H45L65 660H110"/><path d="M400 130H340L310 160V300L285 325H235"/><path d="M400 260H370L345 285V470L320 495H260"/><path d="M400 430H380L360 450V620L330 650H280L260 670V760"/><path d="M400 700H355L335 720H290"/><path d="M140 0V40L160 60H260L280 40V0"/><path d="M200 800V770L220 750H300"/><circle cx="170" cy="285" r="3.5"/><circle cx="140" cy="445" r="3.5"/><circle cx="120" cy="590" r="3.5"/><circle cx="110" cy="660" r="3.5"/><circle cx="140" cy="700" r="3.5"/><circle cx="235" cy="325" r="3.5"/><circle cx="260" cy="495" r="3.5"/><circle cx="280" cy="650" r="3.5"/><circle cx="290" cy="720" r="3.5"/><circle cx="300" cy="750" r="3.5"/></g>
+  <g class="pcb-flow"><path d="M0 90H60L90 120V260L115 285H170" pathLength="100" style="--i:0"/><path d="M0 200H30L55 225V420L80 445H140" pathLength="100" style="--i:1"/><path d="M0 360H20L40 380V560L70 590H120L140 610V700" pathLength="100" style="--i:2"/><path d="M0 640H45L65 660H110" pathLength="100" style="--i:3"/><path d="M400 130H340L310 160V300L285 325H235" pathLength="100" style="--i:4"/><path d="M400 260H370L345 285V470L320 495H260" pathLength="100" style="--i:5"/><path d="M400 430H380L360 450V620L330 650H280L260 670V760" pathLength="100" style="--i:6"/><path d="M400 700H355L335 720H290" pathLength="100" style="--i:7"/><path d="M140 0V40L160 60H260L280 40V0" pathLength="100" style="--i:8"/><path d="M200 800V770L220 750H300" pathLength="100" style="--i:9"/></g>
+</svg>
 <div class="background-glow"></div>
 
 <main class="container">
   <header class="hero">
-    <div class="logo-box"><img src="../assets/images/logo-v2.png" alt="لوگوی نوین پیشرو" width="96" height="96"></div>
+    <div class="logo-box"><img src="../assets/images/logo-v2.png" alt="لوگوی نوین پیشرو" width="72" height="72"></div>
     <h1>NOVIN PISHRO</h1>
-    <p class="tagline">پیشگام صنعت برق</p>
-    <p class="hint">برای کپی، روی دکمهٔ کنار هر شماره بزنید</p>
+    <p class="tagline">پیشرو در صنعت برق</p>
+    <div class="gold-line" aria-hidden="true"></div>
   </header>
 
-  <section id="banks" class="banks" aria-label="حساب‌های بانکی"></section>
+  <p class="pick">بانک خود را انتخاب کنید</p>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="انتخاب بانک"></nav>
+  <section id="panel" class="panel" role="tabpanel" aria-live="polite"></section>
 
-  <footer><p>© 2026 NOVIN PISHRO</p></footer>
+  <footer>
+    <p class="addr">فروشگاه برق نوین پیشرو · صفادشت، تختی</p>
+    <p class="copy-right">© 2026 NOVIN PISHRO</p>
+  </footer>
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script src="script.js?v=1"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
